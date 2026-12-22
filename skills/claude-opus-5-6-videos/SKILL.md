@@ -1,11 +1,11 @@
 ---
 name: claude-opus-5-6-videos
-description: "Find real videos people made with Claude Opus 5.6 by having it write code (39 so far): short films, motion graphics, 3D scenes and explainers, the creator's own prompt when they shared one. Use when the user wants ideas, references or a prompt to start from for a video, animation or 3D scene they want to make with Claude Opus 5.6, Codex or Claude Code, or asks what Claude Opus 5.6 can do with video."
+description: "Find real videos people made with Claude Opus 5.6 by having it write code (65 so far): short films, motion graphics, 3D scenes and explainers, the creator's own prompt when they shared one. Use when the user wants ideas, references or a prompt to start from for a video, animation or 3D scene they want to make with Claude Opus 5.6, Codex or Claude Code, or asks what Claude Opus 5.6 can do with video."
 ---
 
 # videos made with Claude Opus 5.6
 
-[awesome-claude-opus-5.6-videos](https://github.com/JackChen-me/awesome-claude-opus-5.6-videos) collects videos made with Claude Opus 5.6, 39 so far, 9 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new videos are added:
+[awesome-claude-opus-5.6-videos](https://github.com/JackChen-me/awesome-claude-opus-5.6-videos) collects videos made with Claude Opus 5.6, 65 so far, 17 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new videos are added:
 
 ```
 https://raw.githubusercontent.com/JackChen-me/awesome-claude-opus-5.6-videos/main/skills/claude-opus-5-6-videos/cases.jsonl
@@ -19,7 +19,7 @@ The user wants to make a video, an animation or a 3D scene with Claude Opus 5.6 
 
 1. Read `cases.jsonl` next to this file. If you can reach the network, fetch the URL above instead: it has the newest entries.
 2. Filter by `type`: `product` (Product), `scene` (Scene), `film` (Short film), `motion` (Motion graphics), `explainer` (Explainer).
-3. Filter by `stack` when the user names a tool: `threejs` (Three.js), `webgl` (WebGL), `svg` (SVG), `javascript` (JavaScript), `python` (Python), `freecad` (FreeCAD), `claude3d` (Claude 3D Builds), `other` (Other).
+3. Filter by `stack` when the user names a tool: `blender` (Blender), `threejs` (Three.js), `webgl` (WebGL), `svg` (SVG), `javascript` (JavaScript), `python` (Python), `freecad` (FreeCAD), `claude3d` (Claude 3D Builds), `other` (Other).
 4. Search `title` and `summary` for the user's own words.
 5. Keep `hasPrompt: true` first when the user wants a prompt to start from; otherwise keep the file's order.
 6. Show 3 to 6 that fit.
