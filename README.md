@@ -16,6 +16,8 @@ A curated list of videos people made with Anthropic's Claude Opus 5.6 by having 
 npx skills add JackChen-me/awesome-claude-opus-5.6-videos
 ```
 
+**Make your own:** [How to animate your logo with Claude: from a PNG to a finished video](https://agentplugins.pro/guides/animate-a-logo-with-claude/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos)
+
 ## Contents
 
 - [Recently added](#recently-added)
