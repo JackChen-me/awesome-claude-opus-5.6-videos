@@ -2,6 +2,8 @@
 
 By [Pradeep Kapoor](https://x.com/pradeepXkapoor) · [View on X](https://x.com/pradeepXkapoor/status/2135141507258843486) · posted Dec 21, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/claude-opus-5-6/a-conversation-in-threads/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/pradeepXkapoor/status/2135141512220668019). It belongs to Pradeep Kapoor.
@@ -55,7 +57,5 @@ Reusable strand simulation, rendering and transformation systems.
 Work autonomously. Continuously inspect the actual rendered output, identify visual and technical weaknesses, and refine the experience until it reaches an exceptional standard of artistic and technical achievement.
 Do not settle for a functional prototype. Aim to create something that represents the absolute upper limits of what can be achieved through creative coding and Three.js.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/claude-opus-5-6/a-conversation-in-threads/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos)
 
 [All videos in this collection](../README.md)

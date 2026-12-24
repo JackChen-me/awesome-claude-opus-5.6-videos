@@ -2,6 +2,8 @@
 
 By [Dup](https://x.com/Dupxyz) · [View on X](https://x.com/Dupxyz/status/2135148865623847023) · posted Dec 21, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/claude-opus-5-6/kamino-product-reveal/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/Dupxyz/status/2135192356546650135). It belongs to Dup.
@@ -33,7 +35,5 @@ CONSTRAINTS:
 → Every transition must feel like one continuous camera rig
 → Make it look so good that people forget to ask whether an AI actually made it
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-videos/claude-opus-5-6/kamino-product-reveal/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos)
 
 [All videos in this collection](../README.md)
