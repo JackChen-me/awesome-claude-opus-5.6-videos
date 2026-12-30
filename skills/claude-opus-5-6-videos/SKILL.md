@@ -1,11 +1,11 @@
 ---
 name: claude-opus-5-6-videos
-description: "Find real videos people made with Claude Opus 5.6 by having it write code (134 so far): short films, motion graphics, 3D scenes and explainers, the creator's own prompt when they shared one. Use when the user wants ideas, references or a prompt to start from for a video, animation or 3D scene they want to make with Claude Opus 5.6, Codex or Claude Code, or asks what Claude Opus 5.6 can do with video."
+description: "Find real videos people made with Claude Opus 5.6 by having it write code (139 so far): short films, motion graphics, 3D scenes and explainers, the creator's own prompt when they shared one. Use when the user wants ideas, references or a prompt to start from for a video, animation or 3D scene they want to make with Claude Opus 5.6, Codex or Claude Code, or asks what Claude Opus 5.6 can do with video."
 ---
 
 # videos made with Claude Opus 5.6
 
-[awesome-claude-opus-5.6-videos](https://github.com/JackChen-me/awesome-claude-opus-5.6-videos) collects videos made with Claude Opus 5.6, 134 so far, 48 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new videos are added (we count how often it's fetched, to see whether this skill gets used):
+[awesome-claude-opus-5.6-videos](https://github.com/JackChen-me/awesome-claude-opus-5.6-videos) collects videos made with Claude Opus 5.6, 139 so far, 48 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new videos are added (we count how often it's fetched, to see whether this skill gets used):
 
 ```
 https://agentplugins.pro/skill-data/claude-opus-5-6-videos/cases.jsonl
