@@ -2,7 +2,7 @@
 
 [English](motion.md) · **简体中文** · [日本語](motion.ja.md)
 
-**[在 agentplugins.pro 看全部 32 个 →](https://agentplugins.pro/zh/ai-videos/claude-opus-5-6/?genre=motion&utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos)** · [回到完整清单](../README.zh-CN.md)
+**[在 agentplugins.pro 查看全部 32 个 →](https://agentplugins.pro/zh/ai-videos/claude-opus-5-6/?genre=motion&utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos)** · [回到完整清单](../README.zh-CN.md)
 
 - **[Kamino 的产品发布片](https://agentplugins.pro/ai-videos/claude-opus-5-6/kamino-product-reveal/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos)** · 作者：[Dup](https://x.com/Dupxyz) · [在 X 上查看](https://x.com/Dupxyz/status/2135148865623847023) · [提示词](https://agentplugins.pro/ai-videos/claude-opus-5-6/kamino-product-reveal/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos#prompt)<br>48 秒的界面动画，介绍一个加密金融应用，作者就在它的市场团队工作。一条很长的提示词，推理强度 high，一次生成，没有人工修改。
 - **[你现在能做什么？一分钟的回答](https://agentplugins.pro/ai-videos/claude-opus-5-6/what-can-you-do-now/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos)** · 作者：[かおり【doの始祖】](https://x.com/k_kaori_dododo) · [在 X 上查看](https://x.com/k_kaori_dododo/status/2135245229292961832) · [提示词](https://agentplugins.pro/ai-videos/claude-opus-5-6/what-can-you-do-now/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos#prompt)<br>只说要一支一分钟的视频，Opus 5.6 用动词作答：看进一只眼睛，组装一块手表，解出一朵水花，筑起一片山湖，让光绕过黑洞。大约两小时后它交了稿，全程没用图像或视频生成。
