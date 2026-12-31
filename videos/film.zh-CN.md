@@ -2,7 +2,7 @@
 
 [English](film.md) · **简体中文** · [日本語](film.ja.md)
 
-**[在 agentplugins.pro 看全部 47 个 →](https://agentplugins.pro/zh/ai-videos/claude-opus-5-6/?genre=film&utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos)** · [回到完整清单](../README.zh-CN.md)
+**[在 agentplugins.pro 查看全部 47 个 →](https://agentplugins.pro/zh/ai-videos/claude-opus-5-6/?genre=film&utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos)** · [回到完整清单](../README.zh-CN.md)
 
 - **[雨夜最后一圈，拍得像电视直播](https://agentplugins.pro/ai-videos/claude-opus-5-6/rainy-night-race-broadcast/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos)** · 作者：[Alex Albert](https://x.com/alexalbert__) · [在 X 上查看](https://x.com/alexalbert__/status/2135115179168072052) · [提示词](https://agentplugins.pro/ai-videos/claude-opus-5-6/rainy-night-race-broadcast/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos#prompt)<br>两辆虚构的方程式赛车在夜里的大雨中争第一，镜头像体育转播。Anthropic 的 Alex Albert 用一句话描述画面，另外写了可以用哪些工具。全部是代码，连渲染一共约 11 小时。
 - **[松鼠眼里的世界](https://agentplugins.pro/ai-videos/claude-opus-5-6/world-through-a-squirrels-eyes/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-opus-5.6-videos)** · 作者：[Daniel Zambrini](https://x.com/DanielZambrini) · [在 X 上查看](https://x.com/DanielZambrini/status/2135352552531108343)<br>秋天的树林里，当 30 秒红松鼠：钻出树洞，在树枝间一跃，捡到橡果，头顶飞过一只鹰，一路跑回家。全部用 Python 和 Blender 做成，声音也是。作者说只用了一句简单的提示词，在最高强度下跑了 10 小时 40 分钟。
